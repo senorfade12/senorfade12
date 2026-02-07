@@ -21,5 +21,3 @@ I'm a developer working mainly in **game development and FiveM scripting**.
 
 ## 📊 GitHub Stats
 
-![Martin's GitHub stats](https://github-readme-stats.vercel.app/api?username=YourUsername&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YourUsername&layout=compact)
